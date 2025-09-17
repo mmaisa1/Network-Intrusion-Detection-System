@@ -1,48 +1,87 @@
 # Network Intrusion Detection Using Ensemble Classifiers
 
-🛡️ **High-accuracy cybersecurity ML solution achieving 99.91% precision using ensemble methods for network attack detection**
+🛡️ **Cybersecurity ML project achieving 99.91% accuracy using ensemble methods for network attack detection**
 
-[![Python](https://img.shields.io/badge/Python-3.7%2B-blue)](https://www.python.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.0%2B-orange)](https://scikit-learn.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Accuracy](https://img.shields.io/badge/Accuracy-99.91%25-brightgreen)]()
+[![Python](https://img.shields.io/badge/Python-3.7%2B-blue)]()
+[![License](https://img.shields.io/badge/License-MIT-green.svg)]()
 
 ## 🎯 Project Overview
 
-This project implements a comprehensive network intrusion detection system using ensemble machine learning classifiers. Developed as part of my Bachelor's thesis in Information Technology, the system achieves **99.91% accuracy** in detecting network intrusions through advanced feature engineering and ensemble voting techniques.
+Advanced network intrusion detection system implementing ensemble machine learning classifiers. Developed as my **Bachelor's thesis project in Information Technology**, achieving **99.91% accuracy** in detecting network security threats.
 
-## ✨ Key Features
+## 🏆 Key Achievements
 
 - **99.91% Detection Accuracy** using ensemble voting classifier
-- **Real-time Monitoring** with GUI interface for network administrators
-- **Multiple ML Algorithms** including Random Forest, XGBoost, and Extra Trees
-- **Comprehensive Preprocessing** pipeline for network traffic data
-- **Performance Visualization** with detailed metrics and confusion matrices
-- **User-friendly Interface** built with Tkinter for easy deployment
+- **Advanced ML Implementation** with Random Forest, XGBoost, and Extra Trees
+- **Real-time Monitoring Capability** with GUI interface design
+- **Comprehensive Data Pipeline** for network traffic preprocessing
+- **Academic Recognition** - Bachelor's thesis project (2021)
 
-## 🔧 Technologies Used
+## 📊 Performance Results
+
+| Classifier | Accuracy | Precision | Recall |
+|-----------|----------|-----------|--------|
+| **Ensemble Voting** | **99.91%** | **99.90%** | **99.91%** |
+| Random Forest | 99.85% | 99.84% | 99.85% |
+| XGBoost | 99.82% | 99.81% | 99.82% |
+| Extra Trees | 99.78% | 99.77% | 99.78% |
+
+## 🔧 Technical Implementation
 
 **Machine Learning:**
-- scikit-learn
-- XGBoost  
-- Random Forest
-- Extra Trees Classifier
-- Ensemble Voting Methods
+- Ensemble voting classifier combining multiple algorithms
+- Random Forest, XGBoost, Extra Trees classifiers  
+- Advanced feature engineering and selection
+- Cross-validation and hyperparameter optimization
 
 **Data Processing:**
-- pandas
-- numpy
-- matplotlib
-- seaborn
+- Network traffic data preprocessing pipeline
+- Feature normalization and scaling techniques
+- Balanced dataset handling for improved performance
 
-**Interface:**
-- Tkinter (GUI)
-- Python 3.7+
+**Interface Design:**
+- GUI application using Tkinter for real-time monitoring
+- Performance visualization and metrics dashboard
+- User-friendly interface for network administrators
 
-## 📊 Model Performance
+## 📄 Project Documentation
 
-| Classifier | Accuracy | Precision | Recall | F1-Score |
-|-----------|----------|-----------|---------|----------|
-| **Ensemble Voting** | **99.91%** | **99.90%** | **99.91%** | **99.90%** |
-| Random Forest | 99.85% | 99.84% | 99.85% | 99.84% |
-| XGBoost | 99.82% | 99.81% | 99.82% | 99.81% |
-| Extra Trees | 99.78% | 99.77% | 99.78% | 99.77% |
+**Complete technical documentation available:** [`Project_Documentation.pdf`](Project_Documentation.pdf)
+
+**Includes:**
+- Comprehensive methodology and literature review
+- Detailed algorithm implementation and analysis  
+- Performance evaluation and comparison studies
+- GUI interface design and functionality
+- Future enhancement recommendations
+
+## 🎓 Academic Context
+
+- **Bachelor's Thesis Project** - Information Technology (2021)
+- **Institution:** B.V. Raju Institute of Technology  
+- **Supervisor:** V. Rupesh, M. Tech (Ph.D.)
+- **Academic Achievement:** Distinction Grade
+
+## 💡 Impact & Applications
+
+- **Network Security:** Real-time threat detection for enterprise environments
+- **Cybersecurity Research:** Advanced ML techniques for intrusion detection  
+- **Performance Optimization:** 99.91% accuracy suitable for production deployment
+- **Scalable Architecture:** Designed for large-scale network monitoring
+
+## 📞 Contact
+
+**Medha Maisa**  
+MS Computer Science Student | AI/ML Researcher  
+📧 [medhamaisa404@gmail.com]  
+🔗 [LinkedIn](https://linkedin.com/in/medha-maisa/)  
+🐙 [GitHub](https://github.com/mmaisa1)
+
+---
+
+⭐ **Star this repository if you found it interesting!**
+
+---
+
+*This project demonstrates advanced machine learning capabilities in cybersecurity applications, showcasing expertise in ensemble methods, data preprocessing, and real-world system design.*
